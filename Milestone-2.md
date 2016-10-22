@@ -1,0 +1,19 @@
+
+#Storm Cluster Milestone 2
+
+**Storm Cluster URL:** http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:8888/SG_MICROSERVICE_STROMCLUSTERING/gateway/StormClustering/get
+
+Upon hitting the Storm Cluster's end point, XML message will displayed as output
+
+##Docker
+
+**Storm Clustering Dockerhub Link:** https://hub.docker.com/r/kedargn/stormcluster/
+
+For milestone 2, Storm Cluster is running inside Docker container. 
+* Dockerfile contains the instructions for docker image.
+* Travis CI build the docker image according the Dockerfile and pushes it to Dockerhub.
+* Travis CI invokes Amazon Code Deploy. Amazon Code Deploy in turn invokes scripts/install.sh & scripts/before_install.sh script. 
+* scripts/before_install.sh kills the removes Storm Cluster's docker image and container, if it exists.
+* scripts/install.sh script pulls the docker image from Dockerhub and runs it inside docker container in Amazon EC2 instance.
+
+
