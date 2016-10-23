@@ -1,7 +1,11 @@
 
 #Storm Cluster Milestone 2
 
-**Storm Cluster URL:** http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:8888/SG_MICROSERVICE_STROMCLUSTERING/gateway/StormClustering/get
+**Storm Cluster URL:**
+
+Production Server: http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:8888/SG_MICROSERVICE_STROMCLUSTERING/gateway/StormClustering/get
+
+Test Server: http://ec2-35-160-137-157.us-west-2.compute.amazonaws.com:8888/SG_MICROSERVICE_STROMCLUSTERING/gateway/StormClustering/get
 
 Upon hitting the Storm Cluster's end point, XML message will displayed as output. Storm Cluster invokes the Forecast Detector.(https://github.com/SCG-TeamNpComplete/Forecast-Detector)
 
