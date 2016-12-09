@@ -31,4 +31,4 @@ For milestone 2, Storm Cluster is running inside Docker container.
 ![](https://github.com/SoumyaAchar/Integration/blob/master/Selection_029.png?raw=true)
 
 ![](https://github.com/SoumyaAchar/Integration/blob/master/Selection_031.png?raw=true)
-![](https://github.com/SoumyaAchar/Integration/blob/master/Selection_039.png?raw=true)
+![](https://github.com/SoumyaAchar/Integration/blob/master/Selection_030.png?raw=true)
