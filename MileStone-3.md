@@ -35,6 +35,7 @@ For milestone 2, Storm Cluster is running inside Docker container.
 
 ### Testing Fault Tolerance
 * System is tolerant to failure of both e2c instance and microservice running inside docker in ec2. 
+  
   Failure of EC2: 
 
   Failure of Service in Docker:
