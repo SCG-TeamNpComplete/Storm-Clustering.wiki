@@ -40,11 +40,11 @@ For milestone 2, Storm Cluster is running inside Docker container.
 ### Testing Fault Tolerance
 * System is tolerant to failure of both e2c instance and microservice running inside docker in ec2. 
   
-  Failure of EC2: 
- 
-
   Failure of Service in Docker:
-  The Service Gateway contacts zookeeper server running in ec2 to find a running instance of requested microservice. Service Gateway picks ec2 instance in a Round Robin fashion. Request will be successfully addressed as long as at least one instance is running on any of the ec2. 
+  The Service Gateway contacts zookeeper server running in ec2 to find a running instance of requested microservice. Service Gateway picks ec2 instance in a Round Robin fashion. Request will be successfully addressed as long as at least one instance is running on any of the ec2.
+
+  Failure of EC2: 
+  As the zookeeper servers are replicated over a set of 3 ec2 instances, as long as a majority of the servers are available, the ZooKeeper service will be available.
 
 ##Capacity Test
 * We used Apache JMeter to run the capacity Tests. We tried to overwhelm the system by running multiple threads in burst mode. The test results with thread count, error percentage and throughput can be found below:
