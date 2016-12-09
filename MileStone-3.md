@@ -23,7 +23,7 @@ For milestone 2, Storm Cluster is running inside Docker container.
 
 ##Fault Tolerance
 * Zookeeper facilitates fault tolerance. We have deploy ZooKeeper in a cluster/ensemble of two ec2 instances. So even if one ec2 instance crash, the other will take care of the incoming requests. 
-###Instances and Microservices
+### Instances and Microservices
 * We have 3 ec2 instances:
   ec2-35-161-48-143.us-west-2.compute.amazonaws.com
   ec2-35-160-137-157.us-west-2.compute.amazonaws.com
@@ -31,7 +31,7 @@ For milestone 2, Storm Cluster is running inside Docker container.
 * Zookeeper server is running on each ec2 instance and they form an ensemble. 
 * There are 5 microservices running inside docker on each ec2 instance:
   Dataingester, StormDetector, StormCluster, ForecastDetector and Forecast
-###Testing Fault Tolerance
+### Testing Fault Tolerance
 * System is tolerant to failure of both e2c instance and microservice running inside docker in ec2. 
   Failure of EC2: 
 
