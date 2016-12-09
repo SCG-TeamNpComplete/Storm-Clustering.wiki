@@ -35,14 +35,16 @@ For milestone 2, Storm Cluster is running inside Docker container.
 * Zookeeper server is running on each ec2 instance and they form an ensemble. 
 * There are 5 microservices running inside docker on each ec2 instance:
   Dataingester, StormDetector, StormCluster, ForecastDetector and Forecast
+* ServiceGateway is run as microservice on ec2-35-161-48-143.us-west-2.compute.amazonaws.com which is a high availability instance. This is also a single point of failure if this ec2 instance goes down. 
 
 ### Testing Fault Tolerance
 * System is tolerant to failure of both e2c instance and microservice running inside docker in ec2. 
   
   Failure of EC2: 
+ 
 
   Failure of Service in Docker:
-
+  The Service Gateway contacts zookeeper server running in ec2 to find a running instance of requested microservice. Service Gateway picks ec2 instance in a Round Robin fashion. Request will be successfully addressed as long as at least one instance is running on any of the ec2. 
 
 ##Capacity Test
 * We used Apache JMeter to run the capacity Tests. We tried to overwhelm the system by running multiple threads in burst mode. The test results with thread count, error percentage and throughput can be found below:
