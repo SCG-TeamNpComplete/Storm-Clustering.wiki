@@ -26,8 +26,11 @@ For milestone 2, Storm Cluster is running inside Docker container.
 
 ### Instances and Microservices
 * We have 3 ec2 instances:
+  
   ec2-35-161-48-143.us-west-2.compute.amazonaws.com
+  
   ec2-35-160-137-157.us-west-2.compute.amazonaws.com
+  
   ec2-52-15-90-97.us-east-2.compute.amazonaws.com
 * Zookeeper server is running on each ec2 instance and they form an ensemble. 
 * There are 5 microservices running inside docker on each ec2 instance:
